@@ -106,7 +106,7 @@ public class AngelVariantSpawnEggItem extends DeferredSpawnEggItem {
         if (!player.getAbilities().instabuild) {
             stack.shrink(1);
         }
-        player.awardStat(Stats.USED.get(this));
+        player.awardStat(Stats.ITEM_USED.get(this));
         level.gameEvent(player, GameEvent.ENTITY_PLACE, spawned.position());
         return InteractionResultHolder.consume(stack);
     }
