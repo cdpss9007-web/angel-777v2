@@ -1,0 +1,15 @@
+{
+  "entity.angelporcelainfly.angel_porcelain_fly": "白瓷天使 (飛行版)",
+  "item.angelporcelainfly.angel_porcelain_fly_statue": "白瓷天使雕像・豎琴",
+  "item.angelporcelainfly.angel_porcelain_horn_statue": "白瓷天使雕像・號角",
+  "item.angelporcelainfly.angel_porcelain_scroll_statue": "白瓷天使雕像・捲軸書本",
+  "item.angelporcelainfly.angel_porcelain_orb_statue": "白瓷天使雕像・光球",
+  "item.angelporcelainfly.angel_porcelain_fly_spawn_egg": "白瓷天使生怪蛋・豎琴",
+  "item.angelporcelainfly.angel_porcelain_horn_spawn_egg": "白瓷天使生怪蛋・號角",
+  "item.angelporcelainfly.angel_porcelain_scroll_spawn_egg": "白瓷天使生怪蛋・捲軸書本",
+  "item.angelporcelainfly.angel_porcelain_orb_spawn_egg": "白瓷天使生怪蛋・光球",
+  "block.angelporcelainfly.sacred_light_cloud": "聖潔之光白雲朵",
+  "item.angelporcelainfly.sacred_light_cloud": "聖潔之光白雲朵",
+  "effect.angelporcelainfly.sacred_light": "聖潔之光",
+  "creativetab.angelporcelainfly.main": "白瓷天使 (飛行版)"
+}

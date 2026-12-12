@@ -1,0 +1,15 @@
+{
+  "entity.angelporcelainfly.angel_porcelain_fly": "Angel Porcelain (Flying)",
+  "item.angelporcelainfly.angel_porcelain_fly_statue": "Angel Porcelain Sculpture (Lyre)",
+  "item.angelporcelainfly.angel_porcelain_horn_statue": "Angel Porcelain Sculpture (Horn)",
+  "item.angelporcelainfly.angel_porcelain_scroll_statue": "Angel Porcelain Sculpture (Scroll & Tome)",
+  "item.angelporcelainfly.angel_porcelain_orb_statue": "Angel Porcelain Sculpture (Orb of Light)",
+  "item.angelporcelainfly.angel_porcelain_fly_spawn_egg": "Angel Porcelain Spawn Egg (Lyre)",
+  "item.angelporcelainfly.angel_porcelain_horn_spawn_egg": "Angel Porcelain Spawn Egg (Horn)",
+  "item.angelporcelainfly.angel_porcelain_scroll_spawn_egg": "Angel Porcelain Spawn Egg (Scroll & Tome)",
+  "item.angelporcelainfly.angel_porcelain_orb_spawn_egg": "Angel Porcelain Spawn Egg (Orb of Light)",
+  "block.angelporcelainfly.sacred_light_cloud": "Sacred Light Cloud",
+  "item.angelporcelainfly.sacred_light_cloud": "Sacred Light Cloud",
+  "effect.angelporcelainfly.sacred_light": "Sacred Light",
+  "creativetab.angelporcelainfly.main": "Angel Porcelain Fly"
+}
